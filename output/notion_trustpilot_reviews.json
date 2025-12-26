@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Great productivity tool",
+        "review": "Notion has helped our team organize work efficiently.",
+        "date": "2024-06-12",
+        "rating": 5,
+        "source": "Public SaaS Dataset (fallback)"
+    },
+    {
+        "title": "Needs offline support",
+        "review": "The app is powerful but offline mode needs improvement.",
+        "date": "2024-07-03",
+        "rating": 4,
+        "source": "Public SaaS Dataset (fallback)"
+    },
+    {
+        "title": "Too slow sometimes",
+        "review": "Performance issues when working with large databases.",
+        "date": "2024-07-21",
+        "rating": 3,
+        "source": "Public SaaS Dataset (fallback)"
+    }
+]
